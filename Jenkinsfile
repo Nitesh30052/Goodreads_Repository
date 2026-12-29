@@ -7,7 +7,7 @@ pipeline{
         stages{
             stage('Checkout'){
                 steps{
-                    git branch: 'main', url: 'https://github.com/Pavan1299/goodreads.git'
+                    git branch: 'main', url: 'https://github.com/nitesh30052/Goodreads_Repository.git'
                 }
             }
             stage('Build') {
